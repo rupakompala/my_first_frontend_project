@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Just4Kids</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+<div class="logo">
+<img src="kid.jpg">
+<span>Just4Kids</span>
+</div>
+
+<ul class="nav-center">
+
+<li><a href="#" onclick="showSection('home')">Home</a></li>
+
+<li class="dropdown">
+<a href="#">Boys & Girls ▾</a>
+
+<ul class="dropdown-menu">
+<li><a href="#" onclick="showSection('boys')">Boys</a></li>
+<li><a href="#" onclick="showSection('girls')">Girls</a></li>
+</ul>
+
+</li>
+
+<li><a href="#" onclick="showSection('toys')">Toys</a></li>
+<li><a href="#" onclick="showSection('decor')">Decor</a></li>
+<li><a href="#" onclick="showSection('about')">About</a></li>
+
+</ul>
+
+<ul class="nav-right">
+<li><a href="#" onclick="showSection('wishlist')">❤️</a></li>
+<li><a href="#" onclick="showSection('cart')">🛒</a></li>
+<li><a href="#" onclick="showSection('login')">👤 Login</a></li>
+</ul>
+</header>
+
+
+<!-- HOME SECTION -->
+<section id="home" class="section">
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>A Boutique Shop</h1>
+<h2>For Trendy Kids Fashion</h2>
+
+<p>
+Discover cute outfits, toys and decor specially designed for kids.
+Make your little one shine with our stylish collections.
+</p>
+
+<div class="hero-buttons">
+<a href="#" class="btn1">Get Started</a>
+<a href="#" class="btn2">Shop Now</a>
+</div>
+
+</div>
+
+<div class="hero-image">
+<img src="C:\Users\rupak\OneDrive\Desktop\fsd\1">
+</div>
+
+</section>
+
+
+<section class="featured">
+
+<h2 align="center">Featured Picks</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="C:\Users\rupak\OneDrive\Desktop\fsd\2">
+<h3>Yellow Outfit</h3>
+<p>$29.99</p>
+</div>
+
+<div class="card">
+<img src="C:\Users\rupak\OneDrive\Desktop\hackthon\kid2.png">
+<h3>Wooden Toy</h3>
+<p>$19.99</p>
+</div>
+
+<div class="card">
+<img src="C:\Users\rupak\OneDrive\Desktop\hackthon\decor.png">
+<h3>Room Decor</h3>
+<p>$39.99</p>
+</div>
+
+</div>
+
+</section>
+
+</section>
+
+
+<!-- BOYS SECTION -->
+<section id="boys" class="section">
+
+<h2 style="text-align:center;">Boys Collection</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="boy1.png">
+<h3>Boys T-Shirt</h3>
+<p>$24.99</p>
+</div>
+
+<div class="card">
+<img src="boy2.png">
+<h3>Boys Jacket</h3>
+<p>$34.99</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GIRLS SECTION -->
+<section id="girls" class="section">
+
+<h2 style="text-align:center;">Girls Collection</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="girl1.png">
+<h3>Girls Dress</h3>
+<p>$29.99</p>
+</div>
+
+<div class="card">
+<img src="girl2.png">
+<h3>Girls Skirt</h3>
+<p>$25.99</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TOYS SECTION -->
+<section id="toys" class="section">
+
+<h2 style="text-align:center;">Toys Collection</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="toy1.png">
+<h3>Kids Toy</h3>
+<p>$19.99</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- DECOR SECTION -->
+<section id="decor" class="section">
+
+<h2 style="text-align:center;">Decor Collection</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="decor.png">
+<h3>Room Decor</h3>
+<p>$39.99</p>
+</div>
+
+</div>
+
+</section>
+
+ <!-- About Section -->
+  <section id="about" class="section">
+    <div class="about-text fade-in">
+      <h2>Our Story</h2>
+      <p>
+        At Just 4 Kids Boutique, we believe every child deserves comfort and style. 
+        Founded in 2020, our mission has been to bring carefully curated outfits, 
+        toys, and decor that spark joy and creativity in little ones.
+      </p>
+      <p>
+        From eco-friendly fabrics to handcrafted toys, we partner with artisans 
+        and designers who share our passion for quality and sustainability.
+      </p>
+    </div>
+    <div class="about-images slide-in">
+      <img src="founder.png" alt="Founder">
+      <img src="store.png" alt="Storefront">
+    </div>
+  </section>
+
+<section id="wishlist" class="section">
+
+<h2 style="text-align:center;">Your Wishlist ❤️</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="kid1.png">
+<h3>Saved Outfit</h3>
+<p>$29.99</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="toy1.png">
+<h3>Favorite Toy</h3>
+<p>$19.99</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+<section id="cart" class="section">
+
+<h2 style="text-align:center;">Your Cart 🛒</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="kid2.png">
+<h3>Room Decor</h3>
+<p>$39.99</p>
+<button>Remove</button>
+</div>
+
+</div>
+
+<h3 style="text-align:center; margin-top:20px;">Total: $39.99</h3>
+
+<button style="display:block; margin:20px auto;">Checkout</button>
+
+</section>
+<!-- LOGIN SECTION -->
+<section id="login" class="section">
+
+<div class="login-container">
+
+<div class="form-box">
+
+<h2 id="formTitle">Login</h2>
+
+<!-- LOGIN FORM -->
+<form id="loginForm">
+
+<input type="email" placeholder="Email" required>
+<input type="password" placeholder="Password" required>
+
+<button type="submit">Login</button>
+
+<p class="switch-text">
+Don't have an account?
+<span onclick="toggleForm()">Create Account</span>
+</p>
+
+</form>
+
+<!-- REGISTER FORM -->
+<form id="registerForm" style="display:none;">
+
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="password" placeholder="Password" required>
+
+<button type="submit">Create Account</button>
+
+<p class="switch-text">
+Already have an account?
+<span onclick="toggleForm()">Login</span>
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+<!-- FOOTER -->
+<footer>
+
+<p>© 2026 Just 4 Kids Boutique | Designed with ❤️</p>
+
+</footer>
+
+
+<script>
+function showSection(sectionId){
+
+let sections = document.querySelectorAll('.section');
+
+// fade out current
+sections.forEach(sec=>{
+if(sec.classList.contains('active')){
+sec.classList.remove('active');
+sec.classList.add('fade-out');
+}
+});
+
+// wait then show new
+setTimeout(()=>{
+sections.forEach(sec=>{
+sec.style.display="none";
+sec.classList.remove('fade-out');
+});
+
+let active = document.getElementById(sectionId);
+active.style.display="block";
+active.classList.add('active','slide-in');
+
+},300);
+}
+// Toggle Login / Register
+function toggleForm(){
+
+let loginForm = document.getElementById("loginForm");
+let registerForm = document.getElementById("registerForm");
+let title = document.getElementById("formTitle");
+
+if(loginForm.style.display === "none"){
+loginForm.style.display = "block";
+registerForm.style.display = "none";
+title.innerText = "Login";
+}else{
+loginForm.style.display = "none";
+registerForm.style.display = "block";
+title.innerText = "Create Account";
+}
+
+}
+
+// Fake Login Submit
+document.addEventListener("DOMContentLoaded", function(){
+
+document.getElementById("loginForm").addEventListener("submit", function(e){
+e.preventDefault();
+alert("Login Successful ✅");
+});
+
+document.getElementById("registerForm").addEventListener("submit", function(e){
+e.preventDefault();
+alert("Account Created Successfully 🎉");
+});
+
+});
+window.onload = function(){
+document.getElementById("home").classList.add("active");
+document.getElementById("home").style.display="block";
+}
+</script>
+
+</body>
+</html> 
